@@ -162,7 +162,7 @@ namespace BubbleRide.Gameplay
         void RememberRoadPose()
         {
             nextSample = Time.fixedTime + .2f;
-из            var current = new Pose(body.position, body.rotation);
+            var current = new Pose(body.position, body.rotation);
             if (recent.Count > 0 && (recent[recent.Count - 1].position - current.position).sqrMagnitude < 4f)
                 return;
             foreach (var wheel in wheels)

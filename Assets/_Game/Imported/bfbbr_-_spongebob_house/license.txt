@@ -1,0 +1,11 @@
+Model Information:
+* title:	BFBBR - SpongeBob House
+* source:	https://sketchfab.com/3d-models/bfbbr-spongebob-house-df5d5fe6ab5044e28f97af9ef73fb64d
+* author:	SMF Features Developed From Cheryl Hill (https://sketchfab.com/cherylhill28)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "BFBBR - SpongeBob House" (https://sketchfab.com/3d-models/bfbbr-spongebob-house-df5d5fe6ab5044e28f97af9ef73fb64d) by SMF Features Developed From Cheryl Hill (https://sketchfab.com/cherylhill28) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

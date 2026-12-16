@@ -1,0 +1,953 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1803,
+      "max": [
+        767.9302978515625,
+        978.2549438476563,
+        841.2911987304688
+      ],
+      "min": [
+        -267.8684387207031,
+        -88.84747314453125,
+        -190.30877685546875
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 21636,
+      "componentType": 5126,
+      "count": 1803,
+      "max": [
+        0.9992508888244629,
+        0.9999875426292419,
+        1.0
+      ],
+      "min": [
+        -0.9948874711990356,
+        -0.9979768395423889,
+        -0.9999657273292542
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1803,
+      "max": [
+        0.98974609375,
+        0.98974609375
+      ],
+      "min": [
+        0.0100860595703125,
+        0.019683837890625
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 14424,
+      "componentType": 5126,
+      "count": 1803,
+      "max": [
+        0.98486328125,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0272369384765625
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 28848,
+      "componentType": 5126,
+      "count": 1803,
+      "max": [
+        0.98974609375,
+        0.98974609375
+      ],
+      "min": [
+        0.0100860595703125,
+        0.019683837890625
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 4158,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 43272,
+      "componentType": 5126,
+      "count": 1335,
+      "max": [
+        501.4730224609375,
+        415.3674621582031,
+        265.3262939453125
+      ],
+      "min": [
+        -535.174072265625,
+        -465.0016174316406,
+        -20.864757537841797
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 59292,
+      "componentType": 5126,
+      "count": 1335,
+      "max": [
+        0.9934253096580505,
+        0.5871338248252869,
+        0.18738284707069397
+      ],
+      "min": [
+        -0.9996951222419739,
+        -0.99761563539505,
+        -0.14757531881332397
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 43272,
+      "componentType": 5126,
+      "count": 1335,
+      "max": [
+        0.95068359375,
+        0.85693359375
+      ],
+      "min": [
+        0.050384521484375,
+        0.0828857421875
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 53952,
+      "componentType": 5126,
+      "count": 1335,
+      "max": [
+        0.98974609375,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0078125
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 64632,
+      "componentType": 5126,
+      "count": 1335,
+      "max": [
+        0.95068359375,
+        0.85693359375
+      ],
+      "min": [
+        0.050384521484375,
+        0.0828857421875
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 16632,
+      "componentType": 5125,
+      "count": 1701,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 75312,
+      "componentType": 5126,
+      "count": 4276,
+      "max": [
+        393.7500915527344,
+        391.86749267578125,
+        1431.712158203125
+      ],
+      "min": [
+        -328.67401123046875,
+        -361.8465576171875,
+        816.7391967773438
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 126624,
+      "componentType": 5126,
+      "count": 4276,
+      "max": [
+        0.9984332323074341,
+        0.9993284940719604,
+        0.53596431016922
+      ],
+      "min": [
+        -0.9994493722915649,
+        -0.9997318387031555,
+        -0.9999604225158691
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 75312,
+      "componentType": 5126,
+      "count": 4276,
+      "max": [
+        0.96240234375,
+        0.98388671875
+      ],
+      "min": [
+        0.0268402099609375,
+        0.01213836669921875
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 109520,
+      "componentType": 5126,
+      "count": 4276,
+      "max": [
+        0.984375,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.00806427001953125
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 143728,
+      "componentType": 5126,
+      "count": 4276,
+      "max": [
+        0.96240234375,
+        0.98388671875
+      ],
+      "min": [
+        0.0268402099609375,
+        0.01213836669921875
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 23436,
+      "componentType": 5125,
+      "count": 10848,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 177936,
+      "componentType": 5126,
+      "count": 1277,
+      "max": [
+        103.59526824951172,
+        13.971240043640137,
+        111.04690551757813
+      ],
+      "min": [
+        -101.86432647705078,
+        -13.971240043640137,
+        -93.81736755371094
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 193260,
+      "componentType": 5126,
+      "count": 1277,
+      "max": [
+        0.9999991655349731,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9999992847442627,
+        -1.0,
+        -0.9994783997535706
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 177936,
+      "componentType": 5126,
+      "count": 1277,
+      "max": [
+        0.96337890625,
+        0.436767578125
+      ],
+      "min": [
+        0.5859375,
+        0.1497802734375
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 188152,
+      "componentType": 5126,
+      "count": 1277,
+      "max": [
+        0.98583984375,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0078125
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 198368,
+      "componentType": 5126,
+      "count": 1277,
+      "max": [
+        0.96337890625,
+        0.436767578125
+      ],
+      "min": [
+        0.5859375,
+        0.1497802734375
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 66828,
+      "componentType": 5125,
+      "count": 3060,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 208584,
+      "componentType": 5126,
+      "count": 4,
+      "max": [
+        0.0005000000237487257,
+        0.0005000000237487257,
+        0.0
+      ],
+      "min": [
+        -0.0005000000237487257,
+        -0.0005000000237487257,
+        0.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 208632,
+      "componentType": 5126,
+      "count": 4,
+      "max": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 208584,
+      "componentType": 5126,
+      "count": 4,
+      "max": [
+        1.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 79068,
+      "componentType": 5125,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "SMF Features Developed From Cheryl Hill (https://sketchfab.com/cherylhill28)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/bfbbr-spongebob-house-df5d5fe6ab5044e28f97af9ef73fb64d",
+      "title": "BFBBR - SpongeBob House"
+    },
+    "generator": "Sketchfab-16.61.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 79092,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 208616,
+      "byteOffset": 79092,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 208680,
+      "byteOffset": 287708,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 496388,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/MI_BB_SpongeBobHouse62f8d839_5b70_4c64_97ec_bfee1d12fd39_baseColor.png"
+    },
+    {
+      "uri": "textures/MI_BB_SpongeBobHouse_Flowersc9a088ab_6b59_40c4_902e_e782389db12e_baseColor.png"
+    },
+    {
+      "uri": "textures/MI_BB_SpongeBobHouse_036da514ec_c204_40ac_ada9_4087c94b09e4_baseColor.png"
+    },
+    {
+      "uri": "textures/MI_BB_SpongeBobHouse58521db0_923d_4537_b7dd_f88a8055d191_baseColor.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "MI_BB_SpongeBobHouse62f8d839_5b70_4c64_97ec_bfee1d12fd39",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.823942
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "MI_BB_SpongeBobHouse_Flowersc9a088ab_6b59_40c4_902e_e782389db12e",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.823942
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "MI_BB_SpongeBobHouse_036da514ec_c204_40ac_ada9_4087c94b09e4",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.823942
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "MI_BB_SpongeBobHouse58521db0_923d_4537_b7dd_f88a8055d191",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.823942
+      }
+    },
+    {
+      "name": "e9e54178_0545_4bed_93a5_38c2a056d7f9",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_BB_SpongeBobHouse_Bodymo_MI_BB_SpongeBobHouse_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "SM_BB_SpongeBobHouse_Flowersmo_MI_BB_SpongeBobHouse_Flowers_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 7,
+            "POSITION": 6,
+            "TEXCOORD_0": 8,
+            "TEXCOORD_1": 9,
+            "TEXCOORD_2": 10
+          },
+          "indices": 11,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "SM_BB_SpongeBobHouse_Leaves_02mo_MI_BB_SpongeBobHouse_03_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 13,
+            "POSITION": 12,
+            "TEXCOORD_0": 14,
+            "TEXCOORD_1": 15,
+            "TEXCOORD_2": 16
+          },
+          "indices": 17,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "SM_BB_SpongeBobHouse_Valvemo_MI_BB_SpongeBobHouse_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 19,
+            "POSITION": 18,
+            "TEXCOORD_0": 20,
+            "TEXCOORD_1": 21,
+            "TEXCOORD_2": 22
+          },
+          "indices": 23,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "node_8",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 25,
+            "POSITION": 24,
+            "TEXCOORD_0": 26
+          },
+          "indices": 27,
+          "material": 4,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.2204459996194763e-18,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        2.2204459996194763e-18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "USDRoot"
+    },
+    {
+      "children": [
+        3
+      ],
+      "matrix": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "ph4e9t"
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "Geom"
+    },
+    {
+      "children": [
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "name": "node_9"
+    },
+    {
+      "children": [
+        6
+      ],
+      "matrix": [
+        0.09371170401573181,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09371170401573181,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09371170401573181,
+        0.0,
+        1.351627230644226,
+        0.0,
+        2.52632503361383e-06,
+        1.0
+      ],
+      "name": "EntityHolder"
+    },
+    {
+      "children": [
+        7
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.6292067073209182e-07,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        -1.6292067073209182e-07,
+        0.0,
+        -250.0309295654297,
+        190.30877685546875,
+        444.7037658691406,
+        1.0
+      ],
+      "name": "SM_BB_SpongeBobHouse_Bodymo_MI_BB_SpongeBobHouse_0"
+    },
+    {
+      "mesh": 0,
+      "name": "SM_BB_SpongeBobHouse_Bodymo_MI_BB_SpongeBobHouse_0"
+    },
+    {
+      "children": [
+        9
+      ],
+      "matrix": [
+        0.0964648425579071,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0964648425579071,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0964648425579071,
+        0.0,
+        0.0,
+        -4.370585918426514,
+        2.52632503361383e-06,
+        1.0
+      ],
+      "name": "EntityHolder_3"
+    },
+    {
+      "children": [
+        10
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.6292067073209182e-07,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        -1.6292067073209182e-07,
+        0.0,
+        16.85052490234375,
+        20.86479949951172,
+        -24.817060470581055,
+        1.0
+      ],
+      "name": "SM_BB_SpongeBobHouse_Flowersmo_MI_BB_SpongeBobHouse_Flowers_0"
+    },
+    {
+      "mesh": 1,
+      "name": "SM_BB_SpongeBobHouse_Flowersmo_MI_BB_SpongeBobHouse_Flowers_0"
+    },
+    {
+      "children": [
+        12
+      ],
+      "matrix": [
+        0.09124601632356644,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09995026886463165,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08818775415420532,
+        0.0,
+        -1.1621215343475342,
+        93.03768920898438,
+        -1.3750745058059692,
+        1.0
+      ],
+      "name": "EntityHolder_5"
+    },
+    {
+      "children": [
+        13
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.6292067073209182e-07,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        -1.6292067073209182e-07,
+        0.0,
+        -32.53804016113281,
+        -816.7391357421875,
+        15.01063346862793,
+        1.0
+      ],
+      "name": "SM_BB_SpongeBobHouse_Leaves_02mo_MI_BB_SpongeBobHouse_03_0"
+    },
+    {
+      "mesh": 2,
+      "name": "SM_BB_SpongeBobHouse_Leaves_02mo_MI_BB_SpongeBobHouse_03_0"
+    },
+    {
+      "children": [
+        15
+      ],
+      "matrix": [
+        0.0973036140203476,
+        0.0,
+        0.048831384629011154,
+        0.0,
+        0.0,
+        0.11088927090167999,
+        0.0,
+        0.0,
+        -0.04502726346254349,
+        0.0,
+        0.08972335606813431,
+        0.0,
+        -21.007953643798828,
+        10.032419204711914,
+        39.61113357543945,
+        1.0
+      ],
+      "name": "EntityHolder_7"
+    },
+    {
+      "children": [
+        16
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.6292067073209182e-07,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        -1.6292067073209182e-07,
+        0.0,
+        -0.8654708862304688,
+        93.81736755371094,
+        -4.723341717749463e-10,
+        1.0
+      ],
+      "name": "SM_BB_SpongeBobHouse_Valvemo_MI_BB_SpongeBobHouse_0"
+    },
+    {
+      "mesh": 3,
+      "name": "SM_BB_SpongeBobHouse_Valvemo_MI_BB_SpongeBobHouse_0"
+    },
+    {
+      "children": [
+        18
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "node_8"
+    },
+    {
+      "mesh": 4,
+      "name": "node_8"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ]
+}
